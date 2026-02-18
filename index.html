@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>javaScript pratice quetions</h1>
+    <script>
+      // 1. Declare a variable using var, assign a number, redeclare it, and print both values.
+      //  var num =10;
+      //  console.log(num);
+
+      //  var num = 20;
+      //   console.log(num);
+
+      // ------------------------------------------------------------------------------------------------
+
+      // 2. Declare a variable using let and try redeclaring it. Observe the result.
+
+      // let .num=100;
+      //   console.log(num);
+
+      //   let num = 200;
+      //   console.log(num);
+
+      // -------------------------------------------------------------------------------------------------
+
+      // 3. Create a const variable and attempt to reassign it. Handle the error.
+
+      // const pi = 3.14;
+      //        try {
+      //         pi = 3.14159;
+      //         } catch (error) {
+      //         console.error("Error: Cannot reassign a const variable. " + error.message);
+      //        }
+      //  -----------------------------------------------------------------------------------------------------------
+
+      // 4. write a program to demonstrating block scope using let.
+      // {
+      //   let name = "monu";
+      //   console.log(name);
+      // }
+      //   console.log (name);
+      // ---------------------------------------------------------------------------------------------------
+
+      // 5. Write a program showing var does not follow block scope.
+
+      // {
+      //   var name = "montu";
+      //   console.log(name);
+      // }
+      // console.log(name);
+      // -----------------------------------------------------------------------------------------------
+
+      // 6. Create a const object, modify one property, and print before and after values.
+
+      // {
+      //   const person = {
+      //     name: "tonu",
+      //     age: 25,
+      //     city:indore,
+      //   };
+
+      //   console.log("Before modification:", person);
+
+      //   person.age = 30;
+
+      //   console.log("After modification:", person);
+      // }
+
+      // --------------------------------------------------------------------------------------------
+
+      // 7. Declare variables of all primitive data types and print their typeof.
+      // --------------------------------------------------------------------------------------------------
+
+      // 8. Create an array of 5 numbers, print the first element, and add one new element.
+
+      //  let numbers = [1, 2, 3, 4, 5];
+      //   console.log("First element:", numbers[0]);
+      //   numbers.push(6);
+      //   console.log("Updated array:", numbers);
+      // --------------------------------------------------------------------------------------------------
+
+      // 9. Create an object with name, age, city and print all values using dot notation.
+
+      // let person = {
+      //   name: "john",
+      //   age: 30,
+      //   city: "new york",
+      // };
+
+      // console.log(person.name);
+      // console.log(person.age);
+      // console.log(person.city);
+      // ----------------------------------------------------------------------------------------------------
+
+      // // 10. Write a program to check whether a variable is an array.
+
+      //  let arr =[1, 2, 3, 4, 5];
+      //  if (Array.isArray(arr)) {
+      //   console.log("The variable is an array.");
+      //  } else {
+      //   console.log("The variable is not an array.");
+      //  }
+      // -------------------------------------------------------------------------------------------------------------
+
+      // // 11. Copy a primitive variable into another variable, modify one, and print both.
+
+      // let a = 10;
+      // let b = a;
+      // b = 20;
+
+      // console.log("a:", a);
+      // console.log("b:", b);
+      // -------------------------------------------------------------------------------------------------------------------------
+
+      // // 12. Copy an object into another variable, modify one property, and print both objects.
+      // let person1 = {
+      //   name: "Monu",
+      //   age: 25,
+      // };
+
+      // let person2 = { ...person1 };
+
+      // person2.age = 25;
+
+      // console.log("original object:", person1);
+      // console.log("copied object:", person2);
+      // ---------------------------------------------------------------------------------------------------------------------
+
+      // // 13. Perform all arithmetic operations (+, -, *, /, %) on two numbers.
+      // let num1 = 10;
+      // let num2 = 5;
+
+      // console.log("Addition:", num1 + num2);
+      // console.log("Subtraction:", num1 - num2);
+      // console.log("Multipication:", num1 * num2);
+      // console.log("Division:", num1 / num2);
+      // console.log("Modules:", num1 % num2);
+      // --------------------------------------------------------------------------------------------------------------------
+
+      // // 14. Swap two numbers using a third variable.
+
+      // let a = 10;
+      // let b = 20;
+
+      // console.log("Before swapping");
+      // console.log("a =", a);
+      // console.log("b =", b);
+
+      // let temp = a;
+      // a = b;
+      // b = temp;
+
+      // console.log("After swapping");
+      // console.log("a =", a);
+      // console.log("b =", b);
+      // -----------------------------------------------------------------------------------------------------
+
+      // // 15. Swap two numbers without using a third variable.
+
+      //  let a = 40;
+      //  let b = 50;
+
+      //  console.log ("Before swap");
+      //  console.log("a =", a);
+      //  console.log("b =", b);
+
+      //   a = a + b;
+      //   b = a - b;
+      //   a = b - a;
+
+      //  console.log ("After swap");
+      //   console.log("a =", a);
+      //   console.log("b =", b);
+      // ----------------------------------------------------------------------------------------------------------------------------
+
+      // 16. Write a program to check whether a number is even or odd.
+      //  let number = 1;
+
+      //  if (number % 2 === 0) {
+      //    console.log ("The number is Even");
+      //  } else {
+      //    console.log("The number is Odd");
+      //  }
+      // -------------------------------------------------------------------------------------------------------------------------
+
+      // 17. Compare two values using == and === and print the results.
+      //  let a = 2;
+      //  let b = 2;
+
+      // console.log("using == :", a == b);
+      // console.log("using === :", a === b);
+      // --------------------------------------------------------------------------------------------------------------------------
+
+      // 18. Use logical operators: If age > 18 AND hasID is true, print 'Allowed', otherwise 'Not Allowed'.
+
+      // ----------------------------------------------------------------------------------------------------------------------
+
+      // 19. Write a program to find the largest of three numbers.
+      // let a =10;
+      // let b = 45;
+      // let c = 30;
+
+      // if (a > b && a > c) {
+      //   console.log("a is the largest number");
+      // }
+      // else if (b > a && b > c) {
+      //   console.log("b is the largest number");
+      // }
+      //  else {
+      //   console.log("c is the largest number");
+      // }
+      // --------------------------------------------------------------------------------------------------------------------------
+
+      // 20. Write a function declaration to calculate the square of a number.
+      // function square(num){
+      //   return num * num;
+
+      // }
+
+      // let result = square (5);
+      // console.log("The square of 5 is:", result);
+      // --------------------------------------------------------------------------------------------------------------------------------
+
+      // 21. Write a function expression to calculate the cube of a number.
+
+      //     let cube = function(num) {
+      // return num * num * num;
+      //     };
+      //      console.log("The cube of 3 is:", cube(3));
+      // -------------------------------------------------------------------------------------------------------------------------------------
+
+      // 22. Write an arrow function to add two numbers.
+
+      //  let add = (a, b) => {
+      //   return a + b;
+      //  };
+      //  console.log (add(5, 10));
+
+      // ------------------------------------------------------------------------------------------------------
+
+      // 23. Create an arrow function to check if a number is positive, negative, or zero.
+
+      //  let checkNumber = (num) => {
+      //   if (num > 0) {
+      //     return "positive";
+      //   } else if (num < 0) {
+      //     return "negative";
+      //   } else {
+      //     return "zero";
+      //   }
+      // };
+
+      // console.log(checkNumber(5)); // Output: positive
+      // console.log(checkNumber(-3)); // Output: negative
+      // console.log(checkNumber(0)); // Output: zero
+      //  -----------------------------------------------------------------------------------------------------------------------
+
+      // 24. Write a function that returns sum, difference, and product of two numbers.
+
+      // function calculate(a, b) {
+      //   return {
+      //     sum: a + b,
+      //     difference: a - b,
+      //     product: a * b
+      //   };
+      // }
+
+      // let result = calculate(10, 5);
+      // console.log("Sum:", result.sum);
+      // console.log("Difference:", result.difference);
+      // console.log("Product:", result.product);
+      // ---------------------------------------------------------------------------------------------------------------------------
+      // 25. Create a function that takes an array and returns the sum of all elements.
+
+      // -----------------------------------------------------------------------------------------------------------
+      // 26. Create a calculator function that takes (num1, num2, operator) and performs +, -, *, /.
+
+      // ------------------------------------------------------------------------------------------------------------------
+    </script>
+  </body>
+</html>
